@@ -9,6 +9,10 @@ nav:
 
 ## 2026
 
+**Dec 2026**
+
+We are delighted to share exciting news: our research paper, “Benchmarking Nanopore Direct RNA Sequencing Tools for RNA Modification Detection Across Species and Chemistries,” has been accepted for publication in *Advanced Science*.
+
 **Aug 2026**
 
 Great news! Our lab has recently received funding from the National Natural Science Foundation of China (NSFC) for our project investigating RNA modifications in renal cancer. 
