@@ -8,20 +8,24 @@ permalink: /publications/
 
 ## Papers
 
-1.Xuyuan Liu†, Ying Wang†, Yunan Sun, Hang Qin, Yanqiang Li*, Dongyu Zhao*. Benchmarking Nanopore Direct RNA Sequencing Tools for RNA Modification Detection Across Species and Chemistries. Advanced Science. (2026, in press)
+1.Xuyuan Liu†, Ying Wang†, Yunan Sun, Hang Qin, Yanqiang Li*, Dongyu Zhao*. Benchmarking Nanopore Direct RNA Sequencing Tools for RNA Modification Detection Across Species and Chemistries. Advanced Science. (2026, in press).
+
 2. Zhi-Can Fu*,†, Yelian Yan†, Chunchun Wu, Ran Song, Xiaobo Wang, Jianfan Wei, Zhuangzhuang Lu, Tietuo Tao, Peng Lu, Wentao Cui, **Yanqiang Li**, Keliang Wu, Yong Chen^, Tao Huang^, Shenli Yuan^. scTHREAD: a cell-resolved long-read transcriptome database with linked isoform, poly(A), junction, and allelic evidence. Nucleic Acids Research, 2026, gkag1038
 
 3. Zhi-Can Fu†, Chuanxin Zhang†, Yelian Yan, Yuxin Xu, Xiaoyu Yin, Tietuo Tao, Peng Lu, Yalin Liang, Haiyang Wu, Wentao Cui, Runtong Hou, Xuepeng Chen, Yuwen Ke, **Yanqiang Li^**, Zi-Jiang Chen^, Tao Huang^, Keliang Wu^, Shenli Yuan^. ANCHOR: haplotype-aware allelic and isoform inference from single-cell long-read RNA sequencing with de novo variant calling. (Preprint 2026). https://doi.org/10.64898/2026.06.08.730656
         
-        
-        
+                
         
             
-4.   **Tianyuan Zhang**†^, Jia Li†, Chao Tang†, You Wu†, Hao Wu†, Xi-Tong Zhu†, Ziyang Luo†, **Hang Qin**†, Lishan Ding†, Yu Zeng, Shiou Yih Lee, Xiaotao Shen, Shiwen Gao, Zhaoyang Tian, Qian Tang, Mian Li, Muhammad Tahir Ul Qamar, **Yang Dong**, Komivi Dossa, **Yaxuan Zhang**, Hu Chen^, Sanqi An^, Xiang Yu^, Lu Chen^, Dingjie Wang^, Shengli Li^, Ling-Ling Chen^, **Yanqiang Li**^. Nanopore Direct RNA Sequencing and the Epitranscriptome: Advances in Mapping Native RNA Landscapes. iMeta. http://doi.org/10.1002/imt2.70136 (2026)
+4.   **Tianyuan Zhang**†^, Jia Li†, Chao Tang†, You Wu†, Hao Wu†, Xi-Tong Zhu†, Ziyang Luo†, **Hang Qin**†, Lishan Ding†, Yu Zeng, Shiou Yih Lee, Xiaotao Shen, Shiwen Gao, Zhaoyang Tian, Qian Tang, Mian Li, Muhammad Tahir Ul Qamar, **Yang Dong**, Komivi Dossa, **Yaxuan Zhang**, Hu Chen^, Sanqi An^, Xiang Yu^, Lu Chen^, Dingjie Wang^, Shengli Li^, Ling-Ling Chen^, **Yanqiang Li**^. Nanopore Direct RNA Sequencing and the Epitranscriptome: Advances in Mapping Native RNA Landscapes. iMeta. http://doi.org/10.1002/imt2.70136
+        
+         (2026)
           
 5.  Yang Yu†, Gaopeng Xian†, Shaila Saifee, Michael Trembley, Kulandaisamy Arulsamy, **Yanqiang Li**, Shenli Yuan, Min Chen, Yapeng Liu, Jiehui Chen, Yunxia Wang, Yi Wang, Rongbin Zheng, Xinlei Gao, Dean Li, Jiayi Chen, Ingeborg Friehs, Pedro del Nido, Stephen Sanders, Chrystalle Carreon, William Pu^, Kaifu Chen^, and Lili Zhang^. Spatial and single-nucleus multi-omics profiling reveals heterogeneous endothelial cell overabundance in endocardial fibroelastosis. Circulation 154, no. 8 (2026): 771-774 
 
 6. **Hang Qin**, **Yajie Qi**, **Yanqiang Li**†. **Adenosylhomocysteinase–adenosine complex links m6A and cancer lipid metabolism.** Trends in Biochemical Sciences.  10.1016/j.tibs.2026.02.016
+        
+        
         
         
         
